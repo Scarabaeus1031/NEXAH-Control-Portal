@@ -1,10 +1,10 @@
 {
   "schema": "nexah.owner-read-portal.manifest.v1",
   "status": "PUBLIC RELEASE / READ ONLY / NO CONTROL",
-  "built_at": "2026-11-28T02:02:42.605Z",
+  "built_at": "2026-11-28T21:07:46.410Z",
   "authority": "projection-only; authority remains with owning sources",
   "surface_count": 3,
-  "mission_control_verified_sources": 555,
+  "mission_control_verified_sources": 556,
   "scope": [
     "MISSION CONTROL",
     "A0 SCIENCE DESK",
@@ -12,14 +12,14 @@
   ],
   "scarabaeus_return": "https://www.scarabaeus1033.net",
   "file_count": 33,
-  "bytes": 12447964,
+  "bytes": 12449651,
   "sources": [
     {
       "id": "MISSION_CONTROL",
       "label": "MISSION CONTROL",
       "repository": "00 EXECUTIVE/NEXAH-Mission-Control",
       "branch": "codex/mission-control-status-sync",
-      "revision": "005979050e5168916c82fba3b7812a12675152e7",
+      "revision": "9d185eac6faceec8453a8f3b784e6f974276f929",
       "dirty": false,
       "entry": "00 EXECUTIVE/NEXAH-Mission-Control/INTERNAL_NAVIGATOR/index.html",
       "entry_sha256": "dd2336b95f6a171228136f220e10625f0bf8913e0944e44fdaf04a379741ada6"
@@ -29,7 +29,7 @@
       "label": "B0 BUILDER DECK",
       "repository": "10 NEXAH CORE/NEXAH",
       "branch": "codex/core-readme-currentness",
-      "revision": "24ec819018fa05141187368fa7d39ff1a39e485d",
+      "revision": "c563f0fd3ce26681725eed0073b99827c1396c21",
       "dirty": false,
       "entry": "10 NEXAH CORE/NEXAH/BUILDER/B0_BUILDER_DECK/index.html",
       "entry_sha256": "e53c96524b567aebf405a2bf3f64b2d8504f1032250f428eed4b8bc1aeb19bc0"
@@ -45,5 +45,5 @@
       "entry_sha256": "d570e1c741df84832451a718a8c8e654e773c4d79391bd1c315a859e9d6f1a7a"
     }
   ],
-  "released_at": "2026-11-28T02:02:42.802Z"
+  "released_at": "2026-11-28T21:07:46.701Z"
 }
