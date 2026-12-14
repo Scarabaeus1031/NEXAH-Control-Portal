@@ -1,10 +1,10 @@
 {
   "schema": "nexah.owner-read-portal.manifest.v1",
   "status": "PUBLIC RELEASE / READ ONLY / NO CONTROL",
-  "built_at": "2026-11-28T21:07:46.410Z",
+  "built_at": "2026-12-14T02:47:11.272Z",
   "authority": "projection-only; authority remains with owning sources",
   "surface_count": 3,
-  "mission_control_verified_sources": 556,
+  "mission_control_verified_sources": 560,
   "scope": [
     "MISSION CONTROL",
     "A0 SCIENCE DESK",
@@ -12,27 +12,27 @@
   ],
   "scarabaeus_return": "https://www.scarabaeus1033.net",
   "file_count": 33,
-  "bytes": 12449651,
+  "bytes": 12461246,
   "sources": [
     {
       "id": "MISSION_CONTROL",
       "label": "MISSION CONTROL",
       "repository": "00 EXECUTIVE/NEXAH-Mission-Control",
       "branch": "codex/mission-control-status-sync",
-      "revision": "9d185eac6faceec8453a8f3b784e6f974276f929",
+      "revision": "9912257785659b656db1e853325940d99a4999b8",
       "dirty": false,
       "entry": "00 EXECUTIVE/NEXAH-Mission-Control/INTERNAL_NAVIGATOR/index.html",
-      "entry_sha256": "dd2336b95f6a171228136f220e10625f0bf8913e0944e44fdaf04a379741ada6"
+      "entry_sha256": "f6bd5bb89c7f173f9c1c630e9284797755328edb03fa116336d0183ca145a332"
     },
     {
       "id": "B0_BUILDER_DECK",
       "label": "B0 BUILDER DECK",
       "repository": "10 NEXAH CORE/NEXAH",
       "branch": "codex/core-readme-currentness",
-      "revision": "c563f0fd3ce26681725eed0073b99827c1396c21",
+      "revision": "de01f47afefa9e4cc48632d89cf7a024906b8da2",
       "dirty": false,
       "entry": "10 NEXAH CORE/NEXAH/BUILDER/B0_BUILDER_DECK/index.html",
-      "entry_sha256": "e53c96524b567aebf405a2bf3f64b2d8504f1032250f428eed4b8bc1aeb19bc0"
+      "entry_sha256": "0b155a009f60a17a0ec2a98df6acbf45ee08800832779d071a6adf30caa37103"
     },
     {
       "id": "A0_SCIENCE_DESK",
@@ -45,5 +45,5 @@
       "entry_sha256": "d570e1c741df84832451a718a8c8e654e773c4d79391bd1c315a859e9d6f1a7a"
     }
   ],
-  "released_at": "2026-11-28T21:07:46.701Z"
+  "released_at": "2026-12-14T02:47:11.436Z"
 }
